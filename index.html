@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mosaica</title>
+<meta name="description" content="たくさんの動画を 1 つの画面にグリッドで並べて、同時に再生する Windows のアプリ。">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">Mosaica</a>
+  <nav><a href="./" aria-current="page">紹介</a><a href="manual.html">使い方</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</div></header>
+
+<main>
+<div class="hero">
+  <img src="assets/icon.png" alt="Mosaica のアイコン">
+  <div>
+    <h1>Mosaica</h1>
+    <p class="lead">たくさんの動画を 1 つの画面にグリッドで並べて、同時に再生します。</p>
+  </div>
+</div>
+
+<p>フォルダを開くだけで、最大 4 × 5（20 本）の動画が並んで流れます。動画がグリッドの数より多いときは、終わったものから次の動画に入れ替わります。気に入った動画には ★、好きな場面には ♥ を付けて、あとからまとめて見たり、つないだ動画に書き出したりできます。</p>
+
+<h2>スクリーンショット</h2>
+<div class="gallery">
+  <figure><a href="assets/shots/full/1-grid.jpg"><img src="assets/shots/1-grid.jpg" alt="最大 4 × 5、20 本の動画を同時に再生" width="1280" height="720" loading="lazy"></a><figcaption>最大 4 × 5、20 本の動画を同時に再生</figcaption></figure>
+<figure><a href="assets/shots/full/2-hover.jpg"><img src="assets/shots/2-hover.jpg" alt="グリッドごとに再生位置・速度・音量・♥ の区間" width="1280" height="720" loading="lazy"></a><figcaption>グリッドごとに再生位置・速度・音量・♥ の区間</figcaption></figure>
+<figure><a href="assets/shots/full/3-popup.jpg"><img src="assets/shots/3-popup.jpg" alt="クリックで 1 本だけ拡大して見る" width="1280" height="720" loading="lazy"></a><figcaption>クリックで 1 本だけ拡大して見る</figcaption></figure>
+<figure><a href="assets/shots/full/4-favorites.jpg"><img src="assets/shots/4-favorites.jpg" alt="★ と ♥ のお気に入りから、まとめて再生・書き出し" width="1280" height="720" loading="lazy"></a><figcaption>★ と ♥ のお気に入りから、まとめて再生・書き出し</figcaption></figure>
+<figure><a href="assets/shots/full/5-settings.jpg"><img src="assets/shots/5-settings.jpg" alt="設定はワンクリックで。この PC の推奨グリッド数も表示" width="1280" height="720" loading="lazy"></a><figcaption>設定はワンクリックで。この PC の推奨グリッド数も表示</figcaption></figure>
+<figure><a href="assets/shots/full/6-help.jpg"><img src="assets/shots/6-help.jpg" alt="機能と操作の説明をアプリの中で" width="1280" height="720" loading="lazy"></a><figcaption>機能と操作の説明をアプリの中で</figcaption></figure>
+</div>
+<p class="date">画面の動画は、説明のために作った映像です。</p>
+
+<h2>主な機能</h2>
+<div class="features">
+  <div><h3>グリッドで同時再生</h3><p>1 × 1 から 4 × 5 まで。グリッドごとに再生位置・速度・音量（最大 200%）を変えられます。ソロで 1 本だけ鳴らすこともできます。</p></div>
+  <div><h3>自動の入れ替え</h3><p>並べ順は名前・サイズ・更新日時・ランダム。動画がグリッドより多いときは、終わったものから次へ。決まった時間で途中から入れ替えることもできます。</p></div>
+  <div><h3>★ と ♥ のお気に入り</h3><p>動画には ★、好きな場面には ♥ の区間。★ の動画をまとめて流したり、♥ の区間をつないで再生したりできます。</p></div>
+  <div><h3>まとめ動画</h3><p>♥ の区間をつないで、チャプター付きの MP4 に書き出します。区間の名前がチャプターの名前になります。</p></div>
+  <div><h3>録画</h3><p>グリッドの見たままと、聞こえている音を MP4 に録画します。</p></div>
+  <div><h3>2 台の PC で共有</h3><p>外付けドライブに共有フォルダを置くと、2 台の PC で ★ と ♥ をそろえられます。ドライブ文字が変わっても大丈夫です。</p></div>
+  <div><h3>この PC の推奨グリッド数</h3><p>再生しながら GPU の動画デコーダーの使用率を見て、この PC で滑らかに流せるグリッドの数を見積もります。重すぎるときは知らせます。</p></div>
+  <div><h3>キーボードでも</h3><p>全画面（F11）、この動画だけ全画面、拡大表示、チャプターの移動。操作は<a href="manual.html">使い方</a>にまとめています。</p></div>
+</div>
+
+<h2>動作環境</h2>
+<ul>
+  <li>Windows 10（バージョン 2004 以降）・Windows 11、x64</li>
+  <li>対応する形式: MP4・M4V・MKV・MOV・WebM（H.264・HEVC・VP9・AV1 など）。HEVC・VP9・AV1 は、Windows の拡張機能（Microsoft Store）が必要な場合があります。足りないときはアプリが案内します</li>
+  <li>同時に流せる本数は、GPU の動画デコーダーの性能で決まります。30fps の動画で、4 × 5（20 本）は NVIDIA GeForce RTX 4070 Ti SUPER 相当、3 × 3（9 本）は AMD Radeon 8060S 相当の GPU で確かめています。60fps の動画では少なくなります</li>
+</ul>
+
+<h2>入手方法</h2>
+<p>無料、広告なし、アプリ内課金なし。Microsoft Store から入手できます。</p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N8VHJFPNDD7">Microsoft Store で入手</a></p>
+
+<h2>プライバシー</h2>
+<p>Mosaica はインターネットに接続せず、情報を集めたり送ったりしません。設定やお気に入りは、PC の中にだけ保存します。詳しくは<a href="privacy.html">プライバシーポリシー</a>（<a href="privacy-en.html">English</a>）をご覧ください。</p>
+
+<h2 id="contact">お問い合わせ</h2>
+<p>ご質問や不具合のご報告は <a href="https://github.com/berukichi/Mosaica-site/issues">GitHub の Issues</a> へどうぞ。</p>
+
+<h2>使っているもの</h2>
+<p>FFmpeg（LGPL 2.1 以降）、Win2D（MIT）、JetBrains Mono・Inter Tight（SIL Open Font License 1.1）。ライセンス文はアプリに同梱しています。</p>
+
+<section lang="en">
+<h2 id="en">English</h2>
+<p>Mosaica plays many videos at once, side by side in a grid. Open a folder and up to 4 × 5 (20) videos start playing together; when there are more videos than cells, finished ones are replaced by the next. Each cell has its own position, speed and volume (up to 200%). Star whole videos, mark favorite scenes with ♥, play them back together or export them as an MP4 with chapters. Record the grid as you see and hear it, and keep your favorites in sync on two PCs with a share folder on an external drive. While you play, the app estimates how many cells your PC can play smoothly.</p>
+<p>Windows 10 (version 2004 or later) or Windows 11, x64. Formats: MP4, M4V, MKV, MOV and WebM (H.264, HEVC, VP9, AV1 and more; HEVC, VP9 and AV1 may need Windows extensions from the Microsoft Store). Free, no ads, no in-app purchases. The app does not connect to the internet and collects nothing (<a href="privacy-en.html">privacy policy</a>).</p>
+<p><a class="store" href="https://apps.microsoft.com/detail/9N8VHJFPNDD7">Get it on Microsoft Store</a></p>
+<p>For questions or bug reports, please <a href="https://github.com/berukichi/Mosaica-site/issues">open an issue on GitHub</a>.</p>
+</section>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="manual.html">使い方</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="https://github.com/berukichi/Mosaica-site/issues">お問い合わせ</a>
+</div></footer>
+<script src="assets/lightbox.js" defer></script>
+</body>
+</html>

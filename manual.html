@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mosaica の使い方</title>
+<meta name="description" content="Mosaica の使い方: 上のバー、グリッドの操作、右クリック、マウスとキーボード、お気に入りと共有">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">Mosaica</a>
+  <nav><a href="./">紹介</a><a href="manual.html" aria-current="page">使い方</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</div></header>
+
+<main>
+<h1>使い方</h1>
+<p class="lead">アプリの中でも、≡ の設定パネルの「操作説明」か <kbd>F1</kbd> で同じ説明を開けます。</p>
+
+<h2>はじめに</h2>
+<ol>
+  <li>上のバーの「開く ▾」で、動画の入ったフォルダを選びます</li>
+  <li>「GRID」でグリッドの行 × 列を選びます（最大 4 × 5）</li>
+  <li>動画がグリッドの数より多いときは、終わったものから次の動画に入れ替わります</li>
+</ol>
+
+<h2>上のバー</h2>
+<div class="table-wrap"><table>
+  <tr><th>開く ▾</th><td>フォルダかファイルを選んで、動画を並べます</td></tr>
+  <tr><th>GRID</th><td>グリッドの行 × 列を選びます。この PC で重すぎるグリッドは、外側の線が橙になります</td></tr>
+  <tr><th>ORDER</th><td>並べ順（名前・サイズ・更新日時・ランダム）と昇順・降順。↻ で並べ直します</td></tr>
+  <tr><th>再生・一時停止・停止</th><td>すべてのグリッドをまとめて操作します</td></tr>
+  <tr><th>お気に入り ▾</th><td>★ の動画の再生、♥ の区間をつないだ再生、まとめ動画の書き出し、お気に入りの一覧</td></tr>
+  <tr><th>● 録画</th><td>グリッドの見たままと、聞こえている音を MP4 に録画します。もう一度押すと止まります</td></tr>
+  <tr><th>ミュート・音量</th><td>全体の音。ミュートのボタンを右クリックすると、すべてのグリッドのミュートをまとめて変えます</td></tr>
+  <tr><th>全画面</th><td>グリッドごと全画面にします（<kbd>F11</kbd>）</td></tr>
+  <tr><th>≡</th><td>設定パネルを開く・閉じる（<kbd>Ctrl</kbd>+<kbd>,</kbd>）</td></tr>
+</table></div>
+
+<h2>グリッドの操作</h2>
+<p>グリッドにカーソルを載せると、操作が出ます。</p>
+<div class="table-wrap"><table>
+  <tr><th>番号と名前</th><td>上の帯に、グリッドの番号とファイル名</td></tr>
+  <tr><th>シークバー</th><td>ドラッグで再生位置を動かします。白い帯は ♥ の区間</td></tr>
+  <tr><th>♥</th><td>1 回目で区間の記録を始め、2 回目で保存します。カーソルを載せると区間の一覧</td></tr>
+  <tr><th>★</th><td>この動画に星を付ける・外す</td></tr>
+  <tr><th>繰り返し</th><td>入れ替えずに、この動画を頭から流し続けます</td></tr>
+  <tr><th>巻き戻し・早送り</th><td>秒数は設定の [02] で変えられます</td></tr>
+  <tr><th>速度のダイヤル</th><td>ホイールで再生速度。押すと 1 倍に戻ります</td></tr>
+  <tr><th>音量のダイヤル</th><td>ホイールで音量（最大 200%）。押すとミュート、<kbd>Ctrl</kbd>+押すとソロ</td></tr>
+  <tr><th>前後のチャプター</th><td>チャプターのある動画を、拡大表示か「この動画だけ全画面」で見ているとき</td></tr>
+</table></div>
+
+<h2>グリッドの右クリック</h2>
+<div class="table-wrap"><table>
+  <tr><th>別のグリッドにも出す</th><td>同じ動画を、空いているグリッドにも再生位置をずらして出します</td></tr>
+  <tr><th>入れ替えまで ▸</th><td>この時間で、動画の途中でも次の動画に替えます。「既定に従う」なら設定の [02] の時間</td></tr>
+  <tr><th>次の動画に入れ替える</th><td>今すぐ次の動画に替えます</td></tr>
+  <tr><th>ミュート・ソロ</th><td>このグリッドの音を消す。ソロはこのグリッドだけを鳴らし、解除すると元に戻ります</td></tr>
+  <tr><th>♥ 区間の一覧</th><td>この動画の ♥ の区間を見る・名前を付ける・消す</td></tr>
+</table></div>
+
+<h2>マウスとキーボード</h2>
+<div class="table-wrap"><table>
+  <tr><th>クリック</th><td>グリッドを拡大表示。空いているグリッドなら動画を足します</td></tr>
+  <tr><th>ダブルクリック</th><td>この動画だけ全画面</td></tr>
+  <tr><th>ドロップ</th><td>動画ファイルをグリッドに落とすと、そこで再生します</td></tr>
+  <tr><th>ホイール</th><td>グリッドの上で音量、ダイヤルの上でその値</td></tr>
+  <tr><th><kbd>F11</kbd></th><td>全画面にする・戻す</td></tr>
+  <tr><th><kbd>Esc</kbd></th><td>設定・拡大表示・全画面から戻る、♥ の記録を取り消す</td></tr>
+  <tr><th><kbd>Ctrl</kbd>+<kbd>,</kbd></th><td>設定を開く・閉じる</td></tr>
+  <tr><th><kbd>F1</kbd></th><td>操作説明</td></tr>
+</table></div>
+
+<h2>お気に入りと共有</h2>
+<div class="table-wrap"><table>
+  <tr><th>★ 星</th><td>動画ごとのお気に入り。「★ 星の動画をグリッドで再生」でまとめて流せます</td></tr>
+  <tr><th>♥ 区間</th><td>動画の中の好きな場面。つないで再生したり、まとめ動画（チャプター付き MP4）に書き出したりできます</td></tr>
+  <tr><th>区間名</th><td>まとめ動画では、この名前がチャプターと画面の文字になります</td></tr>
+  <tr><th>共有フォルダ</th><td>外付けドライブに置くと、2 台の PC で ★ と ♥ をそろえます。ドライブ文字が変わっても追いかけます</td></tr>
+  <tr><th>ドライブを外す準備</th><td>設定の [04] 共有から。動画を閉じ、お気に入りを書き出してから外せるようにします</td></tr>
+</table></div>
+
+<h2>推奨グリッド数</h2>
+<p>同時に流せる本数は、GPU の動画デコーダーの性能で決まります。Mosaica は再生しながらデコーダーの使用率を見て、この PC で滑らかに流せるグリッドの数を見積もります。結果は GRID の選び方と、設定の [01] に出ます。重い状態が続くと画面の下に知らせが出て、グリッドを減らすボタンが付きます。</p>
+
+<h2>再生できない動画</h2>
+<p>HEVC・VP9・AV1 の動画は、Windows の拡張機能が必要な場合があります。Mosaica は Windows で再生できない動画を、同梱の FFmpeg で開き直します。それでも開けず、拡張機能が足りないことが原因のときは、画面の下に案内が出ます。「Store で開く」で拡張機能のページを開けます。</p>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="./">紹介</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="https://github.com/berukichi/Mosaica-site/issues">お問い合わせ</a>
+</div></footer>
+</body>
+</html>

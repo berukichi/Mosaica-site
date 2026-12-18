@@ -1,0 +1,151 @@
+/* Mosaica site (copied from Kotoha-site): one reading column. Colors follow the app (navy and lime). */
+:root {
+  --bg: #f3f5f8;
+  --fg: #1b2130;
+  --muted: #5a6478;
+  --line: #d9dfea;
+  --panel: #ffffff;
+  --accent: #4d7c0f;
+  --code-bg: #eaeef5;
+  --body: "IBM Plex Sans", "Noto Sans JP", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1014;
+    --fg: #e6e9f0;
+    --muted: #9aa3b5;
+    --line: #2a3040;
+    --panel: #16191f;
+    --accent: #c6f432;
+    --code-bg: #222837;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.8;
+}
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.site-header .inner, main, .site-footer .inner {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.site-header .inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  padding-block: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--fg);
+  text-decoration: none;
+  font-weight: 600;
+}
+.brand img { width: 28px; height: 28px; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .92rem; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a[aria-current="page"], .site-header nav a:hover { color: var(--fg); }
+
+main { padding-block: 40px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 1.3rem; line-height: 1.4; margin: 48px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); text-wrap: balance; }
+h3 { font-size: 1.05rem; margin: 28px 0 4px; }
+p, ul, ol, dl, table { margin: 8px 0 12px; }
+ul, ol { padding-left: 1.4em; }
+li + li { margin-top: 4px; }
+.lead { font-size: 1.08rem; color: var(--muted); }
+.date { color: var(--muted); font-size: .88rem; }
+kbd {
+  font-family: var(--mono);
+  font-size: .85em;
+  background: var(--code-bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0 5px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 28px;
+  margin-bottom: 28px;
+}
+.hero img { width: 112px; height: 112px; flex: none; }
+.hero > div { flex: 1 1 18rem; min-width: 0; }
+
+figure { margin: 24px 0; }
+figure .shot { overflow-x: auto; }
+figcaption { color: var(--muted); font-size: .88rem; margin-top: 6px; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 16px; margin: 16px 0; }
+.features > div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; min-width: 0; }
+.features h3 { margin-top: 0; }
+.features p { margin: 0; color: var(--muted); font-size: .94rem; }
+
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; white-space: nowrap; }
+
+.note { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 18px; }
+.lang-switch { display: flex; gap: 8px; margin: 12px 0 24px; }
+.lang-switch a { text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 2px 14px; font-size: .88rem; }
+
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+.site-footer .inner { padding-block: 20px 32px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.site-footer a { color: var(--muted); }
+
+a.store {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+  text-decoration: none;
+}
+a.store:hover { filter: brightness(1.08); }
+video.trailer { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #000; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 16px; margin: 16px 0; }
+.gallery figure { margin: 0; min-width: 0; }
+.gallery img { display: block; border-radius: 8px; border: 1px solid var(--line); }
+.gallery a { display: block; cursor: zoom-in; }
+dialog.lightbox { border: 0; padding: 0; margin: 0; width: 100vw; height: 100vh; max-width: none; max-height: none; background: transparent; color: #fff; overflow: hidden; }
+dialog.lightbox::backdrop { background: rgba(8, 10, 18, .88); }
+dialog.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+.lightbox figure { margin: 0; padding: 56px 76px; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; box-sizing: border-box; cursor: zoom-out; }
+.lightbox img { min-height: 0; max-width: 100%; max-height: calc(100vh - 150px); width: auto; height: auto; border-radius: 8px; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); }
+.lightbox figcaption { color: #dde; margin-top: 12px; text-align: center; font-size: .95rem; }
+.lightbox button { position: fixed; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .25); background: rgba(30, 34, 50, .75); color: #fff; font-size: 34px; line-height: 1; padding: 0 0 4px; cursor: pointer; }
+.lightbox button:hover { background: rgba(60, 68, 100, .9); }
+.lightbox button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lightbox .lb-prev { left: 12px; }
+.lightbox .lb-next { right: 12px; }
+.lightbox .lb-count { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); color: #bbc; font-size: .85rem; }
+@media (max-width: 600px) { .lightbox figure { padding: 48px 8px; } .lightbox button { top: auto; bottom: 10px; transform: none; } }
+
+/* 下書き用: 動画やスクリーンショットが届くまでの仮の枠。本物に差し替えたら消してよい */
+.placeholder { display: grid; place-items: center; aspect-ratio: 16 / 9; border: 1px dashed var(--line); border-radius: 10px; background: var(--panel); color: var(--muted); font-size: .95rem; text-align: center; padding: 16px; }
